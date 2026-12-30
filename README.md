@@ -3,5 +3,3 @@
 ### Ben Burak
 
 Selam! Yazılım mühendisliğinde ilk yılım. Şu sıralar algoritmalarla uğraşıyorum, öğrendikçe yaptıklarımı buraya ekleyeceğim :)
-
-<img src="siralama.svg" width="100%" alt="Kabarcık sıralama: yan yana iki çubuk karşılaştırılır, büyük olan sağa geçer">
