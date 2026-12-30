@@ -1,4 +1,4 @@
-<a href="https://burakazik.github.io"><img src="afis.svg" width="100%" alt="Burak Azık, yazılım mühendisliği öğrencisi. Siteye git"></a>
+<a href="https://burakazik.netlify.app"><img src="afis.svg" width="100%" alt="Burak Azık, yazılım mühendisliği öğrencisi. Siteye git"></a>
 
 ### Ben Burak
 
