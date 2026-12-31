@@ -61,6 +61,7 @@
 <text x="51" y="244" font-size="100" font-weight="700" letter-spacing="-4">Burak Azık</text>
 <text x="56" y="312" font-size="36" font-family="Georgia, 'Times New Roman', serif" font-style="italic">Yolun başındayım,</text>
 <text x="56" y="356" font-size="36" font-family="Georgia, 'Times New Roman', serif" font-style="italic">yaza yaza öğreniyorum.</text>
+<g id="git"><rect x="700" y="338" width="248" height="66" rx="33" fill="#86d9ff"/><text x="730" y="381" font-size="30" font-weight="600" fill="#04101c">Siteme git</text><path d="M890 371H918M907 360L918 371L907 382" fill="none" stroke="#04101c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
 </g>
 </g>
 </svg>
