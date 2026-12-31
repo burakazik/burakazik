@@ -8,4 +8,6 @@ Selam! Yazılım mühendisliğinde ilk yılım. Şu sıralar algoritmalarla uğr
 
 **[Bebek Adımları](https://github.com/burakazik/bebek-adimlari)**: Java öğrenirken yazdığım 22 küçük program.
 
-**[Harput: Casusun Kaçışı](https://github.com/alicoskun1/Harput-Casusun-Kacisi-v3.0)**: Tarayıcıda oynanan 3D kaçış oyunu. Üç kişilik bir ekiple yaptık. [Oyunu oyna](https://sagsoldirsek.vercel.app/)
+**[Harput: Casusun Kaçışı](https://github.com/alicoskun1/Harput-Casusun-Kacisi-v3.0)**: Kuşatma altındaki Harput Kalesi'nden kaçtığın 3D gizlilik oyunu. Üç kişilik bir ekiple yaptık, Game Jam'de 3. olduk. [Oyunu oyna](https://sagsoldirsek.vercel.app/)
+
+**[Sitemdeki deneyler](https://burakazik.netlify.app/#deney)**: Nehir bulmacası, sayı tahmini, noktayla pi bulma gibi tarayıcıda oynanan beş küçük algoritma denemesi.

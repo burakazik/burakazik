@@ -56,6 +56,7 @@
 </g>
 <rect width="1000" height="440" fill="url(#p)"/>
 <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" fill="#f1f7ff">
+<g id="logo" transform="translate(56 44) scale(1.6)" fill="none" stroke-linecap="round"><rect x=".5" y=".5" width="31" height="31" rx="8.5" fill="#0a1a30" stroke="#2b5c86"/><path d="M5.6 18.2C14 18.2 10.6 6.8 19 6.8" stroke="#5b8dff" stroke-width="2.2"/><path d="M9 22C18 22 14 10 23 10" stroke="#9be1ff" stroke-width="3.6"/><path d="M13 25.2C21.4 25.2 18 13.8 26.4 13.8" stroke="#a78bff" stroke-width="2.2"/></g>
 <text x="56" y="142" font-size="27" font-weight="600" fill="#86d9ff">Yazılım mühendisliği öğrencisi</text>
 <text x="51" y="244" font-size="100" font-weight="700" letter-spacing="-4">Burak Azık</text>
 <text x="56" y="312" font-size="36" font-family="Georgia, 'Times New Roman', serif" font-style="italic">Yolun başındayım,</text>
